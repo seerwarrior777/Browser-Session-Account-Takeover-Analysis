@@ -1,6 +1,5 @@
 # Browser-Session-Account-Takeover-Analysis
 Investigation Overview
-# Browser Session Account Takeover Analysis
 
 **Project Type:** SOC Investigation  
 **Platform:** SOC Simulator  
